@@ -82,7 +82,7 @@ Secondly, it uses a system of metaruns, where consequtive runs are connected int
 2. Install Homebrew if not already installed (see https://brew.sh/).
 3. Install dependencies:
    ```bash
-   brew install cmake sdl3 sdl3-image sdl3-ttf
+   brew install cmake sdl3 sdl3_image sdl3_ttf
    ```
 4. Navigate to the Sil-More source directory.
 5. Configure and build:
